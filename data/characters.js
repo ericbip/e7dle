@@ -1,7 +1,7 @@
 // E7dle Character Data
 // Fuente: https://github.com/CeciliaBot/CeciliaBot.github.io
-// Generado: 2026-11-23T21:09:24.367Z
-// Total héroes: 389
+// Generado: 2026-11-30T22:19:11.427Z
+// Total héroes: 392
 
 const CHARACTERS_UNIQUE = [
   {
@@ -3504,6 +3504,33 @@ const CHARACTERS_UNIQUE = [
     "gender": "Female",
     "rarity": "5★",
     "portrait": "https://raw.githubusercontent.com/CeciliaBot/E7Assets-Temp/main/assets/face/c1191_l.png"
+  },
+  {
+    "name": "Bunny Girl Great Detective Moro",
+    "element": "Light",
+    "role": "Thief",
+    "zodiac": "Virgo",
+    "gender": "Female",
+    "rarity": "5★",
+    "portrait": "https://raw.githubusercontent.com/CeciliaBot/E7Assets-Temp/main/assets/face/c2187_l.png"
+  },
+  {
+    "name": "Uncharted Pioneer Politis",
+    "element": "Ice",
+    "role": "Knight",
+    "zodiac": "Sagittarius",
+    "gender": "Female",
+    "rarity": "5★",
+    "portrait": "https://raw.githubusercontent.com/CeciliaBot/E7Assets-Temp/main/assets/face/c7016_l.png"
+  },
+  {
+    "name": "Uncharted Pioneer Politis",
+    "element": "Wind",
+    "role": "Soul Weaver",
+    "zodiac": "Pisces",
+    "gender": "Female",
+    "rarity": "5★",
+    "portrait": "https://raw.githubusercontent.com/CeciliaBot/E7Assets-Temp/main/assets/face/c5002_l.png"
   }
 ];
 
