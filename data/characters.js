@@ -1,6 +1,6 @@
 // E7dle Character Data
 // Fuente: https://github.com/CeciliaBot/CeciliaBot.github.io
-// Generado: 2026-11-30T22:19:11.427Z
+// Generado: 2026-12-07T22:42:52.172Z
 // Total héroes: 392
 
 const CHARACTERS_UNIQUE = [
@@ -3515,7 +3515,7 @@ const CHARACTERS_UNIQUE = [
     "portrait": "https://raw.githubusercontent.com/CeciliaBot/E7Assets-Temp/main/assets/face/c2187_l.png"
   },
   {
-    "name": "Uncharted Pioneer Politis",
+    "name": "Bunny Girl Mafia Yufine",
     "element": "Ice",
     "role": "Knight",
     "zodiac": "Sagittarius",
@@ -3524,7 +3524,7 @@ const CHARACTERS_UNIQUE = [
     "portrait": "https://raw.githubusercontent.com/CeciliaBot/E7Assets-Temp/main/assets/face/c7016_l.png"
   },
   {
-    "name": "Uncharted Pioneer Politis",
+    "name": "Bunny Girl Maid Cecilia",
     "element": "Wind",
     "role": "Soul Weaver",
     "zodiac": "Pisces",
