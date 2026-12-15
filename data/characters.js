@@ -1,6 +1,6 @@
 // E7dle Character Data
 // Fuente: https://github.com/CeciliaBot/CeciliaBot.github.io
-// Generado: 2026-12-07T22:42:52.172Z
+// Generado: 2026-12-15T06:27:55.187Z
 // Total héroes: 392
 
 const CHARACTERS_UNIQUE = [
